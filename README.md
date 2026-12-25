@@ -20,7 +20,7 @@
   <img src="https://streak-stats.demolab.com/?user=seyhunak&theme=dark" alt="GitHub streak stats" />
 </p>
 
-I design solutions for your team and company that save hours, then set them up in the tools you already use: Claude and other major tools. 20+ years building software, 10+ in banking and fintech. Based in Ankara, Türkiye, working with banks and regulated enterprises in the UAE/GCC.
+I find the work that eats your team's hours, build the AI workflow that does it, and set it up in the tools you already use, Claude included. 20+ years building software, 10+ in banking and fintech. Based in Ankara, Türkiye, working with banks and regulated enterprises in the UAE/GCC.
 
 ## Currently
 
