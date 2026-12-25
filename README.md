@@ -4,12 +4,13 @@
   <img src="assets/hex-pipeline.svg" alt="AI delivery pipeline: assess, govern, retrieve, orchestrate" width="100%">
 </p>
 
-**AI Delivery Lead • Enterprise Architect • Engineering Leader**
+**AI consultant for enterprise and business owners**
 
 [![/dev/null activity](https://dev-null.sh/@seyhunak/graph.svg?theme=auto)](https://dev-null.sh/@seyhunak)
 
 [![Website](https://img.shields.io/badge/Website-seyhunakyurek.com-0A0A0A?style=flat-square&logo=googlechrome&logoColor=white)](https://www.seyhunakyurek.com/)
 [![Resume](https://img.shields.io/badge/Resume-seyhunakyurek.com%2Fresume-0A0A0A?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://seyhunakyurek.com/resume)
+[![Book a call](https://img.shields.io/badge/Book_a_call-20_min-0A0A0A?style=flat-square&logo=googlecalendar&logoColor=white)](https://seyhunakyurek.com/contact)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-seyhunak-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seyhunak/)
 [![Substack](https://img.shields.io/badge/Substack-seyhunak-FF6719?style=flat-square&logo=substack&logoColor=white)](https://seyhunak.substack.com/)
 [![GitHub followers](https://img.shields.io/github/followers/seyhunak?style=flat-square&logo=github&label=Follow)](https://github.com/seyhunak)
@@ -19,26 +20,25 @@
   <img src="https://streak-stats.demolab.com/?user=seyhunak&theme=dark" alt="GitHub streak stats" />
 </p>
 
-I help organizations turn ambitious ideas into production-ready AI platforms, digital products, and scalable engineering organizations — with 20+ years across fintech, banking, and enterprise technology in the UAE and Azerbaijan.
+I design solutions for your team and company that save hours, then set them up in the tools you already use: Claude and other major tools. 20+ years building software, 10+ in banking and fintech. Based in Ankara, Türkiye, working with banks and regulated enterprises in the UAE/GCC.
 
 ## Currently
 
 * 🔭 Building production AI systems — RAG, agent orchestration, and LLMOps for regulated industries.
-* 🛠️ Maintaining [twitter-bootstrap-rails](https://github.com/seyhunak/twitter-bootstrap-rails) — **4.4k stars, 973 forks**, shipped through Bootstrap 2 → 5.
-* ✍️ Writing on AI, architecture, and engineering leadership — [Substack](https://seyhunak.substack.com/) and [Dev.to](https://dev.to/seyhunak).
-* 🎤 Available for speaking on enterprise AI and engineering leadership.
-* 🤝 Open to collaboration on AI and open-source projects.
+* 📘 Publishing free [AI playbooks](https://seyhunakyurek.com/open-source#playbooks) — agent security, human in the loop, cost, evals, RAG, MCP, and AI-native SDLC.
+* 🛠️ Maintaining [twitter-bootstrap-rails](https://github.com/seyhunak/twitter-bootstrap-rails) — **4.4k stars, 960+ forks**, shipped through Bootstrap 2 → 5.
+* ✍️ Writing on my [blog](https://seyhunakyurek.com/blog), [Substack](https://seyhunak.substack.com/), and [Dev.to](https://dev.to/seyhunak).
+* 🤝 Open for new projects, speaking, and open-source collaboration — [get in touch](https://seyhunakyurek.com/contact).
 
 ---
 
 ## Highlights
 
-* **Career** — 20+ years in fintech & banking across ING, ABB, eBay, Commercial Bank of Dubai, and International Bank of Azerbaijan (13+ organizations).
-* **Open source** — Maintainer of [twitter-bootstrap-rails](https://github.com/seyhunak/twitter-bootstrap-rails), one of the most-starred Ruby on Rails libraries (**4.4k stars, 973 forks**) with over a decade of continuous maintenance across major version generations.
-* **AI today** — Production AI systems for regulated industries: **100+ agents** in production, plus RAG pipelines, multi-agent orchestration, LLMOps, and real-time fraud scoring on Azure OpenAI + Anthropic.
-* **Published methods** — [ai-sdlc](https://github.com/seyhunak/ai-sdlc) (agentic SDLC) and [ai-delivery-playbook](https://github.com/seyhunak/ai-delivery-playbook) (enterprise AI delivery aligned to CBUAE and UAE PDPL).
+* **Career** — 20+ years building software, 10+ in fintech & banking, including ING, eBay, Commercial Bank of Dubai, and International Bank of Azerbaijan (ABB).
+* **AI today** — RAG pipelines, multi-agent orchestration, LLMOps, and real-time fraud scoring for regulated industries, on Azure OpenAI and Anthropic. 35+ [case studies](https://seyhunakyurek.com/#work).
+* **Open source** — Maintainer of [twitter-bootstrap-rails](https://github.com/seyhunak/twitter-bootstrap-rails), with over a decade of continuous releases, plus AI platforms, playbooks, and [free decision tools](https://seyhunakyurek.com/tools).
 * **Leadership** — Cross-functional teams of 8–12 engineers; 100% on-time delivery across 12 major releases; release cycles cut from 2 weeks to 2 days; PCI DSS compliance.
-* **Credentials** — 28 certifications including IBM and Anthropic AI credentials, 5 books, 38 AI projects shipped. B.Sc. Electronics & Communication Engineering. English (C2), German (B1).
+* **Credentials** — 78 [certifications and badges](https://seyhunakyurek.com/achievements), including Anthropic Claude Academy, OpenAI Academy, IBM, and AMD ROCm. B.Sc. Electronics & Communication Engineering. English (C2), Turkish, German (B1).
 
 ---
 
@@ -109,37 +109,38 @@ I help organizations turn ambitious ideas into production-ready AI platforms, di
 
 ## Featured Projects
 
-### [ai-sdlc](https://github.com/seyhunak/ai-sdlc)
+### AI Delivery Method
 
-**AI-Led SDLC** · agentic-ai · spec-driven-development
+* **[ai-sdlc](https://github.com/seyhunak/ai-sdlc)** — an AI-led software development lifecycle reference: methodology, stack, toolkit, and skills for running an agentic SDLC.
+* **[ai-delivery-playbook](https://github.com/seyhunak/ai-delivery-playbook)** — delivering generative AI in regulated banking, aligned to **CBUAE** and **UAE PDPL** requirements, from use-case approval through release and monitoring.
 
-An AI-Led software development lifecycle reference — methodology, stack, toolkit, and skills for running an agentic SDLC. A synthesis of AWS AI-DLC, spec-driven governance, and Azure + GitHub agentic implementation.
+### Playbooks
 
-### [ai-delivery-playbook](https://github.com/seyhunak/ai-delivery-playbook)
+Free PDFs with editable slides, each with its own repo and blog post.
 
-**AI Delivery Playbook** · regulated banking · CBUAE · UAE PDPL
+* **[Agent security](https://github.com/seyhunak/agent-security-playbook)** — limit what a tricked agent can cost you: prompt injection, permissions, sandboxing, incident response. [Read the post](https://seyhunakyurek.com/blog/agent-security-playbook)
+* **[Human in the loop](https://github.com/seyhunak/human-in-the-loop-playbook)** — nine ways to put a person in an AI workflow, and how each one fails. [Read the post](https://seyhunakyurek.com/blog/human-in-the-loop-playbook)
+* **[AI cost](https://github.com/seyhunak/ai-cost-playbook)** — nine ways to cut your AI bill, and what each one costs you in quality. [Read the post](https://seyhunakyurek.com/blog/ai-cost-playbook)
+* **[AI evals](https://github.com/seyhunak/ai-evals-playbook)** — nine ways to test an AI system, and when to trust each one. [Read the post](https://seyhunakyurek.com/blog/ai-evals-playbook)
+* **[RAG architectures](https://github.com/seyhunak/rag-architectures-playbook)** — nine common architectures, and how to choose by the way your system fails. [Read the post](https://seyhunakyurek.com/blog/rag-architectures-playbook)
+* **[MCP implementation](https://github.com/seyhunak/mcp-implementation-playbook)** — how to design, build, secure, and run Model Context Protocol servers. [Read the post](https://seyhunakyurek.com/blog/mcp-implementation-playbook)
+* **[AI-native SDLC](https://github.com/seyhunak/ai-native-sdlc-playbook)** — software delivery when agents do most of the execution and people own the decisions. [Read the post](https://seyhunakyurek.com/blog/ai-native-sdlc-playbook)
 
-The delivery counterpart to `ai-sdlc`: an enterprise playbook for delivering generative AI in regulated banking, aligned to **CBUAE** and **UAE PDPL** requirements. Centralizes governance, architecture, delivery, and operational-readiness documentation, with decision points traceable from use-case approval through release and monitoring.
+### Platforms & Tools
 
-### [twitter-bootstrap-rails](https://github.com/seyhunak/twitter-bootstrap-rails)
+* **[ORYN](https://github.com/seyhunak/oryn)** — self-hosted quality engineering. AI reasons, Rust executes, evidence proves, humans govern.
+* **[Skilldeck](https://github.com/seyhunak/skilldeck)** — local-first library of 250 AI agents, skills, prompts, and routines, with a native macOS app.
+* **[ForgeBench](https://github.com/seyhunak/forgebench)** — reproducible, provider-agnostic benchmark for whether a prompt, few-shot, or fine-tune change improved a domain task.
+* **[LLM Analytics](https://github.com/seyhunak/llmanalytics)** — native macOS app showing what your AI coding tools cost, without your history leaving your Mac.
+* **[LedgerLens](https://github.com/seyhunak/ledgerlens)** — financial document intelligence: invoice extraction, deterministic policy rules, cited answers, and human review routing.
+* **[CraftedCode](https://github.com/seyhunak/craftedcode)** — native AI coding terminal in a single Swift binary: project-aware chat, autonomous loops, MCP tools, and agent skills.
+* **[mnemosyne](https://github.com/seyhunak/mnemosyne)** — local-first memory for AI applications: plain Markdown notes, Obsidian-native, no server.
+* **[ai-buyer-tools](https://github.com/seyhunak/ai-buyer-tools)** — the source of the free AI decision tools at [seyhunakyurek.com/tools](https://seyhunakyurek.com/tools): token cost and ROI, EU AI Act, build vs buy, and more.
+* **[agent-architecture-teardowns](https://github.com/seyhunak/agent-architecture-teardowns)** — industry processes re-engineered as multi-agent workflows, with diagrams and API costs.
 
-**4.4k stars · 973 forks** · Ruby on Rails
+### Ruby on Rails
 
-Bootstrap integration for Rails, maintained from Bootstrap 2 through Bootstrap 5 — currently at [v5.4.0](https://github.com/seyhunak/twitter-bootstrap-rails/releases/tag/v5.4.0) with full Rails 8 and Propshaft support. Over a decade of continuous releases by the maintainer, and one of the most widely used libraries in the Ruby on Rails ecosystem.
-
-### [CraftedCode](https://github.com/seyhunak/craftedcode)
-
-Native AI coding terminal. A framework for building production-grade AI agents, coding assistants, and automation workflows.
-
-### [awesome-ai](https://github.com/seyhunak/awesome-ai)
-
-A curated list of Enterprise AI, LLMs, GenAI, AI agents, MCP, governance, security, MLOps, and production-ready AI tools.
-
-### [mnemosyne](https://github.com/seyhunak/mnemosyne)
-
-**Local-first AI memory** · Python · Obsidian-native
-
-Persistent memory for AI applications. Notes live as plain `.md` files on disk — readable by agents, editable in Obsidian, owned by you. Retrieval is BM25-ranked full-text search over a SQLite index that can be rebuilt and deleted at any time without losing a byte. No server, no embedding model, no vendor; one dependency.
+* **[twitter-bootstrap-rails](https://github.com/seyhunak/twitter-bootstrap-rails)** — **4.4k stars · 960+ forks**. Bootstrap for Rails, maintained from Bootstrap 2 through 5, with Rails 8 and Propshaft support. [Releases](https://github.com/seyhunak/twitter-bootstrap-rails/releases)
 
 ---
 
@@ -147,12 +148,15 @@ Persistent memory for AI applications. Notes live as plain `.md` files on disk �
 
 Long-running reference lists I maintain across the domains I work in.
 
+* **[awesome-ai](https://github.com/seyhunak/awesome-ai)** — enterprise AI, LLMs, agents, MCP, governance, security, MLOps, and production-ready AI tools.
+* **[awesome-claude](https://github.com/seyhunak/awesome-claude)** — Claude: models, API, agents, MCP, Claude Code, and the Anthropic certification program.
 * **[awesome-banking](https://github.com/seyhunak/awesome-banking)** — the banking domain: products, payments, security, compliance, architecture, AI, low-code/no-code, and mobile design.
 * **[awesome-bots](https://github.com/seyhunak/awesome-bots)** — a directory of AI bots: assistants, coding agents, web crawlers, and automation workflows.
+* **[awesome_superpowers](https://github.com/seyhunak/awesome_superpowers)** — a field guide to obra/superpowers: install, skills, pipeline internals, and cost tuning.
 * **[awesome-omarchy](https://github.com/seyhunak/awesome-omarchy)** — an opinionated guide to Omarchy: themes, plugins, dotfiles, hardware, and everything from ISO to ricing.
 * **[awesome-job](https://github.com/seyhunak/awesome-job)** — the job market: portals, company career pages, remote boards, headhunters, interview prep, CV services, and salary intel across GCC/MENA/EU/US.
 
-Browse the rest of my work at [github.com/seyhunak](https://github.com/seyhunak).
+See the full showcase at [seyhunakyurek.com/open-source](https://seyhunakyurek.com/open-source).
 
 ---
 
@@ -165,29 +169,19 @@ Browse the rest of my work at [github.com/seyhunak](https://github.com/seyhunak)
 
 ---
 
-## Speaking & Events
+## Speaking Topics
 
 * **AI Delivery in Regulated Industries** — Enterprise AI architecture and governance for banking and fintech.
 * **Production Multi-Agent Systems** — Architecture patterns for enterprise AI at scale.
 * **Engineering Leadership** — Building and scaling high-performing distributed teams.
 
-More talks and appearances on my [website](https://www.seyhunakyurek.com/).
-
----
-
-## Books & Reading
-
-* **AI at Work: Future-Proofing Your Career in the Age of Automation**
-* **Modern Fintech & Banking Transformation: A Comprehensive Guide**
-* **Invisible Colleagues: Redefining Work in the Age of AI**
-
-Full list on [Substack](https://seyhunak.substack.com/) and [Dev.to](https://dev.to/seyhunak).
+To book a talk or workshop, [get in touch](https://seyhunakyurek.com/contact).
 
 ---
 
 ## Writing & Publications
 
-I write about AI, engineering leadership, software architecture, product development, fintech innovation, and the future of work — on [Substack](https://seyhunak.substack.com/) and [Dev.to](https://dev.to/seyhunak).
+I write about AI, engineering leadership, software architecture, product development, fintech innovation, and the future of work — on my [blog](https://seyhunakyurek.com/blog), [Substack](https://seyhunak.substack.com/), and [Dev.to](https://dev.to/seyhunak).
 
 ---
 
