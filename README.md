@@ -163,7 +163,7 @@ See the full showcase at [seyhunakyurek.com/open-source](https://seyhunakyurek.c
 ## Latest Releases
 
 <!-- RELEASES START -->
-- [v5.6.2](https://github.com/seyhunak/twitter-bootstrap-rails/releases/tag/v5.6.2) — 2026-12-18
+- [v5.6.3](https://github.com/seyhunak/twitter-bootstrap-rails/releases/tag/v5.6.3) — 2026-12-27
 - [1.0](https://github.com/seyhunak/craftedcode/releases/tag/1.0) — 2026-06-27
 <!-- RELEASES END -->
 
